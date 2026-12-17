@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Python Workshop",
+    "date": "2027-02-01",
+    "location": "Room 301",
+    "category": "Education",
+    "capacity": 30,
+    "isFree": true
+  },
+  {
+    "id": 2,
+    "title": "Chess Tournament",
+    "date": "2027-02-02",
+    "location": "Student Lounge",
+    "category": "Sport",
+    "capacity": 32,
+    "isFree": true
+  },
+  {
+    "id": 3,
+    "title": "AI Hackathon",
+    "date": "2027-02-03",
+    "location": "IT Lab",
+    "category": "Technology",
+    "capacity": 60,
+    "isFree": true
+  },
+  {
+    "id": 4,
+    "title": "Acoustic Night",
+    "date": "2027-02-04",
+    "location": "Main Hall",
+    "category": "Music",
+    "capacity": 120,
+    "isFree": false
+  },
+  {
+    "id": 5,
+    "title": "English Speaking Club",
+    "date": "2027-02-05",
+    "location": "Room 205",
+    "category": "Education",
+    "capacity": 20,
+    "isFree": true
+  },
+  {
+    "id": 6,
+    "title": "Basketball Tournament",
+    "date": "2027-02-06",
+    "location": "Sports Hall",
+    "category": "Sport",
+    "capacity": 80,
+    "isFree": true
+  },
+  {
+    "id": 7,
+    "title": "Web Development Meetup",
+    "date": "2027-02-07",
+    "location": "Room 402",
+    "category": "Technology",
+    "capacity": 45,
+    "isFree": true
+  },
+  {
+    "id": 8,
+    "title": "Student Jazz Concert",
+    "date": "2027-02-08",
+    "location": "Main Hall",
+    "category": "Music",
+    "capacity": 150,
+    "isFree": false
+  },
+  {
+    "title": "Football Tournament",
+    "date": "2027-03-15",
+    "location": "Stadium",
+    "category": "Sport",
+    "capacity": 100,
+    "isFree": true,
+    "id": 9
+  },
+  {
+    "title": "Football Tournament",
+    "date": "2027-03-15",
+    "location": "Stadium",
+    "category": "Sport",
+    "capacity": 100,
+    "isFree": true,
+    "id": 10
+  },
+  {
+    "title": "hackalem",
+    "date": "2026-12-30",
+    "location": "AEC",
+    "category": "Technology",
+    "capacity": 100,
+    "isFree": true,
+    "id": 11
+  },
+  {
+    "title": "hackaton",
+    "date": "2027-01-01",
+    "location": "AITU",
+    "category": "Technology",
+    "capacity": 150,
+    "isFree": true,
+    "id": 12
+  }
+]

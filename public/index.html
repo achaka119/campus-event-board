@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Event Board</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script src="/app.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Event Board</h1>
+        <p>Discover university events and activities</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>Add New Event</h2>
+
+            <form id="eventForm">
+
+                <input type="text"
+                       id="title"
+                       placeholder="Event title"
+                       aria-label="Event title"
+                       required>
+
+                <input type="date"
+                       id="date"
+                       aria-label="Event date"
+                       required>
+
+                <input type="text"
+                       id="location"
+                       placeholder="Location"
+                       aria-label="Location"
+                       required>
+
+                <select id="category"
+                        aria-label="Category"
+                        required>
+
+                    <option value="">Select category</option>
+                    <option>Education</option>
+                    <option>Sport</option>
+                    <option>Technology</option>
+                    <option>Music</option>
+
+                </select>
+
+                <input type="number"
+                       id="capacity"
+                       placeholder="Capacity"
+                       aria-label="Capacity"
+                       required>
+
+                <label>
+                    <input type="checkbox" id="isFree">
+                    Free event
+                </label>
+
+                <button type="submit">Add Event</button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="events-section">
+
+            <h2>Upcoming Events</h2>
+
+            <select id="filter" aria-label="Filter by category">
+
+                <option value="">All Categories</option>
+                <option>Education</option>
+                <option>Sport</option>
+                <option>Technology</option>
+                <option>Music</option>
+
+            </select>
+
+            <div id="events"></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
